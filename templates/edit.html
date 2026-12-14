@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Edit Item | FindIt</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <h2 class="logo">
+            <span class="logo-icon">🔍</span>
+            Find<span>It</span>
+        </h2>
+
+        <div class="nav-links">
+
+            <a href="{{ url_for('home') }}">Home</a>
+
+            <a href="{{ url_for('view_items') }}">View Items</a>
+
+            {% if session.get('user_id') %}
+
+                <span>Welcome, {{ session.get('user_name') }}</span>
+
+                <form action="{{ url_for('logout') }}" method="POST">
+                    <button type="submit">Logout</button>
+                </form>
+
+            {% else %}
+
+                <a href="{{ url_for('login') }}">Login</a>
+
+                <a href="{{ url_for('register') }}">Register</a>
+
+            {% endif %}
+
+        </div>
+
+    </nav>
+
+
+    <!-- Edit Form -->
+    <section class="report-section">
+
+        <h1>Edit Item Details</h1>
+
+        <p>Update your lost or found item information.</p>
+
+        <form method="POST" class="report-form">
+
+            <h3>Item Information</h3>
+
+            <label>Item Name</label>
+            <input
+                type="text"
+                name="item_name"
+                value="{{ item.item_name }}"
+                required
+            >
+
+            <label>Category</label>
+
+            <select name="category" required>
+
+                <option value="">Select Category</option>
+
+                {% for category in ["Electronics", "Books", "ID Card", "Wallet", "Keys", "Clothing", "Other"] %}
+
+                    <option value="{{ category }}"
+                        {% if item.category == category %}selected{% endif %}>
+                        {{ category }}
+                    </option>
+
+                {% endfor %}
+
+            </select>
+
+            <label>Description</label>
+            <textarea name="description" required>{{ item.description }}</textarea>
+
+            <label>Location</label>
+            <input
+                type="text"
+                name="location"
+                value="{{ item.location }}"
+                required
+            >
+
+            <label>Date</label>
+            <input
+                type="date"
+                name="item_date"
+                value="{{ item.item_date }}"
+                required
+            >
+
+            <h3>Contact Information</h3>
+
+            <label>Contact Name</label>
+            <input
+                type="text"
+                name="contact_name"
+                value="{{ item.contact_name }}"
+                required
+            >
+
+            <label>Phone Number</label>
+            <input
+                type="tel"
+                name="phone"
+                value="{{ item.phone }}"
+                pattern="[0-9]{10}"
+                maxlength="10"
+                required
+            >
+
+            <label>Email Address</label>
+            <input
+                type="email"
+                name="email"
+                value="{{ item.email }}"
+                required
+            >
+
+            <button type="submit" class="primary-btn">
+                Update Item
+            </button>
+
+            <a href="{{ url_for('view_items') }}" class="secondary-btn">
+                Cancel
+            </a>
+
+        </form>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 FindIt | Smart Campus Lost & Found System</p>
+    </footer>
+
+</body>
+</html>

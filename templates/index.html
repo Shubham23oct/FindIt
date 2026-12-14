@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FindIt - Smart Campus Lost & Found</title>
+
+         <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <h2 class="logo">
+            <span class="logo-icon">🔍</span>
+            Find<span>It</span>
+        </h2>
+
+        <div class="nav-links">
+
+            <a href="{{ url_for('home') }}">Home</a>
+
+            <a href="{{ url_for('report', item_type='lost') }}">
+                Report Lost
+            </a>
+
+            <a href="{{ url_for('report', item_type='found') }}">
+                Report Found
+            </a>
+
+            <a href="{{ url_for('view_items') }}">View Items</a>
+
+            {% if session.get('user_id') %}
+
+                <span>Welcome, {{ session.get('user_name') }}</span>
+
+                <form action="{{ url_for('logout') }}" method="POST">
+                    <button type="submit">Logout</button>
+                </form>
+
+            {% else %}
+
+                <a href="{{ url_for('login') }}">Login</a>
+
+                <a href="{{ url_for('register') }}">Register</a>
+
+            {% endif %}
+
+        </div>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Lost Something on Campus?</h1>
+
+            <h2>Find It. Report It. Reunite.</h2>
+
+            <p class="hero-description">
+                Welcome to FindIt – your smart campus Lost and Found platform.
+                Report missing belongings, share found items, and reconnect
+                with your belongings through your college community.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="{{ url_for('report', item_type='lost') }}"
+                   class="primary-btn">
+                    Report Lost Item
+                </a>
+
+                <a href="{{ url_for('report', item_type='found') }}"
+                   class="secondary-btn">
+                    Report Found Item
+                </a>
+
+                <a href="{{ url_for('view_items') }}"
+                   class="view-btn">
+                    View All Items
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Features Section -->
+    <section class="features">
+
+        <h2>How FindIt Helps You</h2>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <h3>📢 Report Lost Items</h3>
+                <p>
+                    Report your missing belongings with item details and location.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🎒 Report Found Items</h3>
+                <p>
+                    Help others by reporting items you have found on campus.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🔎 Search Items</h3>
+                <p>
+                    Search reported lost and found items quickly and easily.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 FindIt | Smart Campus Lost & Found System</p>
+    </footer>
+
+</body>
+</html>

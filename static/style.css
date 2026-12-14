@@ -1,0 +1,611 @@
+
+/* =================================
+   FindIt - Global Styling
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F0FDFA;
+    color: #123B4A;
+    line-height: 1.6;
+}
+
+/* =================================
+   Navigation Bar
+================================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 18px 6%;
+    background: #123B4A;
+    color: white;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+    color: white;
+    margin: 0;
+}
+
+.logo span:not(.logo-icon) {
+    color: #5EEAD4;
+}
+
+.logo-icon {
+    font-size: 25px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #5EEAD4;
+}
+
+.nav-links span {
+    color: #99F6E4;
+    font-weight: bold;
+}
+
+.nav-links form {
+    margin: 0;
+}
+
+.nav-links button {
+    background: #14B8A6;
+    color: white;
+    border: none;
+    padding: 9px 16px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* =================================
+   Hero Section
+================================= */
+
+.hero {
+    background: linear-gradient(135deg, #123B4A, #0F766E);
+    color: white;
+    padding: 85px 25px;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    color: #99F6E4;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.hero-description {
+    max-width: 700px;
+    margin: 25px auto;
+    font-size: 17px;
+    line-height: 1.9;
+    color: #E0F2F1;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.hero-buttons a {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-buttons a:hover {
+    transform: translateY(-3px);
+}
+
+/* =================================
+   Buttons
+================================= */
+
+.primary-btn,
+.secondary-btn,
+.view-btn {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: #14B8A6;
+    color: white;
+    border: none;
+}
+
+.primary-btn:hover {
+    background: #0F766E;
+}
+
+.secondary-btn {
+    background: #CCFBF1;
+    color: #123B4A;
+    border: 1px solid #99F6E4;
+}
+
+.secondary-btn:hover {
+    background: #99F6E4;
+}
+
+.view-btn {
+    background: white;
+    color: #123B4A;
+}
+
+.view-btn:hover {
+    background: #CCFBF1;
+}
+
+/* =================================
+   Features Section
+================================= */
+
+.features {
+    padding: 60px 6%;
+    text-align: center;
+    background: #F0FDFA;
+}
+
+.features > h2 {
+    font-size: 30px;
+    color: #0F766E;
+    margin-bottom: 30px;
+}
+
+.feature-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.feature-card {
+    flex: 1 1 250px;
+    max-width: 330px;
+    padding: 30px 22px;
+    background: white;
+    border: 1px solid #CCFBF1;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(15, 118, 110, 0.12);
+}
+
+.feature-card h3 {
+    color: #0F766E;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #526B73;
+    line-height: 1.7;
+}
+
+/* =================================
+   Report, Login, Register and Edit
+================================= */
+
+.report-section {
+    max-width: 650px;
+    width: 92%;
+    margin: 45px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+}
+
+.report-section h1 {
+    color: #0F766E;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.report-section > p {
+    color: #64748B;
+    margin-bottom: 22px;
+}
+
+.report-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.report-form h3 {
+    color: #0F766E;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.report-form label {
+    font-weight: bold;
+    color: #123B4A;
+}
+
+.report-form input,
+.report-form select,
+.report-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #CBD5E1;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.report-form input:focus,
+.report-form select:focus,
+.report-form textarea:focus {
+    outline: none;
+    border-color: #14B8A6;
+    box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.12);
+}
+
+.report-form textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.report-form button {
+    margin-top: 12px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.report-form > p {
+    margin-top: 12px;
+    color: #64748B;
+}
+
+.report-form > p a {
+    color: #0F766E;
+    font-weight: bold;
+}
+
+/* =================================
+   Success and Error Messages
+================================= */
+
+.success-message {
+    background: #DCFCE7;
+    color: #166534;
+    padding: 14px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* =================================
+   Items Page Headings
+================================= */
+
+body > h1 {
+    text-align: center;
+    color: #0F766E;
+    margin: 30px 15px;
+    font-size: 30px;
+}
+
+body > h2 {
+    text-align: center;
+    color: #0F766E;
+    margin: 30px 15px 20px;
+}
+
+/* =================================
+   Search Form
+================================= */
+
+.search-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    max-width: 700px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+.search-form input {
+    flex: 1;
+    min-width: 180px;
+    padding: 13px 15px;
+    border: 1px solid #99F6E4;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.search-form input:focus {
+    outline: none;
+    border-color: #14B8A6;
+}
+
+.search-form button {
+    padding: 13px 20px;
+    background: #14B8A6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.search-form button:hover {
+    background: #0F766E;
+}
+
+.search-form a {
+    padding: 13px 17px;
+    background: #CCFBF1;
+    color: #123B4A;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/* =================================
+   Lost and Found Item Cards
+================================= */
+
+.item-card {
+    max-width: 650px;
+    width: 92%;
+    margin: 22px auto;
+    padding: 25px;
+    background: white;
+    border: 1px solid #CCFBF1;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+
+.item-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(15, 118, 110, 0.12);
+}
+
+.item-card h3 {
+    color: #0F766E;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.item-card h4 {
+    color: #123B4A;
+    margin-top: 18px;
+}
+
+.item-card p {
+    color: #526B73;
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+.item-card strong {
+    color: #123B4A;
+}
+
+/* Lost and Found Badges */
+
+.lost-badge,
+.found-badge {
+    display: inline-block;
+    padding: 6px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.lost-badge {
+    background: #FEE2E2;
+    color: #DC2626;
+}
+
+.found-badge {
+    background: #DCFCE7;
+    color: #15803D;
+}
+
+/* =================================
+   Edit and Delete Buttons
+================================= */
+
+.edit-btn {
+    display: inline-block;
+    background: #0F766E;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 7px;
+    margin-top: 12px;
+    margin-right: 8px;
+}
+
+.edit-btn:hover {
+    background: #115E59;
+}
+
+.delete-btn {
+    background: #DC2626;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.delete-btn:hover {
+    background: #991B1B;
+}
+
+/* =================================
+   Back to Home
+================================= */
+
+.back-home {
+    text-align: center;
+    margin: 35px auto;
+}
+
+.back-home a {
+    display: inline-block;
+    background: #0F766E;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.back-home a:hover {
+    background: #115E59;
+}
+
+/* =================================
+   Footer
+================================= */
+
+.footer {
+    background: #123B4A;
+    color: white;
+    text-align: center;
+    padding: 22px 15px;
+    margin-top: 35px;
+}
+
+.footer p {
+    color: white;
+    margin: 0;
+}
+
+/* =================================
+   Mobile Responsive Design
+================================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 18px 15px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 13px;
+    }
+
+    .hero {
+        padding: 55px 18px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero h2 {
+        font-size: 22px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons a {
+        width: 100%;
+    }
+
+    .features {
+        padding: 40px 15px;
+    }
+
+    .feature-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .feature-card {
+        width: 100%;
+    }
+
+    .report-section {
+        padding: 22px;
+    }
+
+    .search-form {
+        flex-direction: column;
+    }
+
+    .search-form input,
+    .search-form button,
+    .search-form a {
+        width: 100%;
+    }
+
+    .item-card {
+        padding: 20px;
+    }
+}
